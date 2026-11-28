@@ -20,8 +20,7 @@ Os materiais estão divididos em pastas para facilitar a navegação:
 | `04-javascript` | Conceitos de programação e interatividade. |
 | `05-atividades` | Exercícios e atividades desenvolvidos durante as aulas. |
 | `06-projetos` | Projetos práticos e trabalhos realizados no semestre. |
-| `07-materiais-de-apoio` | Resumos, referências e materiais complementares. |
-| `08-imagens-e-recursos` | Arquivos de imagem e outros recursos utilizados nos projetos. |
+| `07-imagens-e-recursos` | Arquivos de imagem e outros recursos utilizados nos projetos. |
 
 ## 💻 Tecnologias e Ferramentas
 
