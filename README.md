@@ -55,6 +55,6 @@ Este repositório representa uma compilação dos conhecimentos e práticas dese
 ---
 
 **Disciplina:** Web Design  
-**Instituição:** [UNIFACENS]  
-**Professor:** [DEIVISON SHINDI TAKATU]  
-**Período:** [2º Semestre / 2026]
+**Instituição:** UNIFACENS
+**Professor:** Prof. Me. Deivison S. Takatu  
+**Período:** 2º Semestre / 2026
