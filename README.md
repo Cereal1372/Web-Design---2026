@@ -32,6 +32,9 @@ Durante o desenvolvimento das atividades, foram utilizadas ferramentas e tecnolo
 - **JavaScript:** implementação de funcionalidades e interatividade.
 - **Visual Studio Code:** editor de código-fonte.
 - **Git e GitHub:** controle de versão e armazenamento dos projetos.
+- **Vercel:** plataforma utilizada para hospedagem e *deploy* automatizado dos projetos web.
+- **Figma / Stitch / Uizard:** ferramentas utilizadas para prototipação e design de interfaces (UX/UI).
+- **Canvas:** plataforma de gestão de aprendizagem para envio de atividades e avaliações.
 
 ## 🎯 Objetivos de Aprendizagem
 
@@ -41,6 +44,9 @@ Durante o desenvolvimento das atividades, foram utilizadas ferramentas e tecnolo
 - Desenvolver funcionalidades utilizando JavaScript.
 - Praticar a organização e documentação de códigos.
 - Conhecer ferramentas de versionamento e colaboração.
+- Praticar técnicas de SEO (Search Engine Optimization).
+- Desenvolver layouts responsivos (Mobile-First).
+- Realizar o Deploy de Aplicações.
 
 ## 📌 Considerações Finais
 
